@@ -6,6 +6,9 @@
   "labels": ["dependencies"],
   "pinDigests": true,
   "minimumReleaseAge": "3 days",
+  "semanticCommits": "enabled",
+  "semanticCommitType": "chore",
+  "semanticCommitScope": "deps",
   "internalChecksFilter": "strict",
   "packageRules": [
     {
@@ -19,6 +22,10 @@
     {
       "matchManagers": ["github-actions"],
       "groupName": "GitHub Actions"
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "semanticCommitType": "ci"
     }
   ]
 }
