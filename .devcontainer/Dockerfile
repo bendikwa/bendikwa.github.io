@@ -1,4 +1,4 @@
-FROM ruby:4.0@sha256:e7e33621dd8ac85cdfa472b9c13ac1ec03cedf9e15b79c696891cf11226980c6
+FROM ruby:4.0@sha256:d5115d88dd8b35eaea515d02f12c29aba5d2c4db287016914201b2f008a76476
 RUN gem install jekyll
 
 ENV BUNDLE_APP_CONFIG=.bundle
